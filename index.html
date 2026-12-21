@@ -156,6 +156,24 @@ footer{padding:40px 0;font-size:14px;color:rgba(45,45,45,.55)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 footer a{font-weight:600;color:var(--ink)}
 
+/* German Mystery Club */
+.gmc{background:var(--ink);color:#fff;overflow:hidden}
+.gmc .eyebrow{color:var(--apricot)}
+.gmc h2{color:#fff}
+.gmc-head{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.gmc-logo{width:180px;height:180px;border-radius:36px;background:rgba(255,255,255,.06);border:2px dashed rgba(244,162,97,.55);display:grid;place-items:center;overflow:hidden}
+.gmc-logo img{width:100%;height:100%;object-fit:contain}
+.gmc-logo .ph{font-size:64px;line-height:1}
+.gmc-head p{font-size:19px;color:rgba(255,255,255,.75);max-width:560px;margin-top:18px}
+.gmc .level{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--apricot);color:var(--ink);font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;box-shadow:0 3px 0 var(--apricot-deep)}
+.gmc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.gmc-cards .card{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1);box-shadow:none;color:#fff}
+.gmc-cards .icon{font-size:32px;line-height:1}
+.gmc-cards h3{font-size:24px;margin:16px 0 10px}
+.gmc-cards p{color:rgba(255,255,255,.72);font-size:17px}
+@media (max-width:960px){.gmc-cards{grid-template-columns:1fr}}
+@media (max-width:640px){.gmc-head{grid-template-columns:1fr;gap:28px}.gmc-logo{width:132px;height:132px;border-radius:28px}}
+
 /* Motion */
 @keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(24px,-28px) scale(1.07)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
@@ -204,6 +222,7 @@ footer a{font-weight:600;color:var(--ink)}
       <a class="l" href="#app">The app</a>
       <a class="l" href="#prices">Prices</a>
       <a class="l" href="#about">About Ellen</a>
+      <a class="l" href="#mystery-club">Mystery Club</a>
       <a class="btn btn-pop book" href="#">Book a lesson</a>
     </div>
   </div>
@@ -354,7 +373,28 @@ footer a{font-weight:600;color:var(--ink)}
       <p class="eyebrow">Your teacher</p>
       <h2 style="margin-top:16px">Hi, this is Ellen.</h2>
       <p>Ellen is a German linguist who teaches every level from A1 to C1, one student at a time.</p>
+      <p>She is also the founder of <a href="#mystery-club" style="font-weight:700;color:var(--forest);text-decoration:underline;text-underline-offset:3px">German Mystery Club</a>, an app where you learn German by solving mysteries.</p>
       <div class="langs"><span>🇩🇪 German</span><span>🇬🇧 English</span><span>🇫🇷 French</span><span>Some Russian</span><span>Some Norwegian</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gmc pad" id="mystery-club">
+  <div class="wrap">
+    <div class="gmc-head reveal">
+      <!-- German Mystery Club logo: swap the span for <img src="img/german-mystery-club.png" alt="German Mystery Club logo" /> -->
+      <div class="gmc-logo"><span class="ph" aria-hidden="true">🔍</span></div>
+      <div>
+        <p class="eyebrow">Founded by Ellen</p>
+        <h2 style="margin-top:16px">German Mystery Club</h2>
+        <p>German Mystery Club is Ellen's app for learning German as a game. You read the clues, work out what happened and practise your German without noticing.</p>
+        <span class="level">For A2 to B1 learners</span>
+      </div>
+    </div>
+    <div class="gmc-cards">
+      <div class="card reveal"><div class="icon">🕵️</div><h3>A new case every month</h3><p>Ellen writes each mystery herself. Solve one in German to unlock the next.</p></div>
+      <div class="card reveal" style="transition-delay:.08s"><div class="icon">🧩</div><h3>Pitched at your level</h3><p>Every case is written for A2 to B1 for now, so you understand most of it and stretch for the rest.</p></div>
+      <div class="card reveal" style="transition-delay:.16s"><div class="icon">🐕</div><h3>Solve it together</h3><p>Swap theories with other members and check the leaderboard. Harriet the German shepherd shows you the way.</p></div>
     </div>
   </div>
 </section>
