@@ -47,7 +47,7 @@ nav{position:sticky;top:0;z-index:40;transition:background .3s,box-shadow .3s}
 nav.scrolled{background:rgba(255,248,240,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(45,45,45,.06)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .brand{display:flex;align-items:center;gap:12px;font-family:"Playfair Display",serif;font-weight:700;font-size:19px}
-.logo{width:40px;height:40px;border-radius:12px;background:var(--apricot);display:grid;place-items:center;font-size:16px;box-shadow:0 3px 0 var(--apricot-deep)}
+.logo{width:40px;height:40px;border-radius:12px;object-fit:cover;box-shadow:0 3px 0 var(--apricot-deep)}
 .navlinks{display:flex;align-items:center;gap:6px}
 .navlinks a.l{padding:8px 14px;border-radius:999px;font-weight:600;font-size:15px;color:rgba(45,45,45,.7);transition:background .2s,color .2s}
 .navlinks a.l:hover{background:rgba(0,0,0,.05);color:var(--ink)}
@@ -199,7 +199,7 @@ footer a{font-weight:600;color:var(--ink)}
 
 <nav id="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><div class="logo">GE</div><span>German with Ellen</span></a>
+    <a class="brand" href="#top"><img class="logo" src="ellen.jpg" alt="" width="40" height="40" /><span>German with Ellen</span></a>
     <div class="navlinks">
       <a class="l" href="#app">The app</a>
       <a class="l" href="#prices">Prices</a>
