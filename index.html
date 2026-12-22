@@ -143,7 +143,7 @@ h2{font-size:clamp(38px,5vw,60px)}
 .about{background:#fff}
 .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
 .portrait{aspect-ratio:4/5;border-radius:36px;background:linear-gradient(145deg,var(--apricot) 0%,#f7b985 55%,var(--apricot-soft) 100%);position:relative;overflow:hidden;display:grid;place-items:center}
-.portrait b{font-family:"Playfair Display",serif;font-size:140px;color:rgba(45,45,45,.88)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .langs{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .langs span{background:var(--forest-soft);color:var(--forest-deep);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
 .about p{font-size:19px;color:rgba(45,45,45,.75);margin-top:18px}
@@ -447,7 +447,7 @@ footer a{font-weight:600;color:var(--ink)}
 
 <section class="about pad" id="about">
   <div class="wrap about-grid">
-    <div class="portrait reveal"><b>E</b></div>
+    <div class="portrait reveal"><img src="img/ellen-portrait.jpg" alt="Ellen" loading="lazy" width="965" height="1280" /></div>
     <div class="reveal">
       <p class="eyebrow">Your teacher</p>
       <h2 style="margin-top:16px">Hi, this is Ellen.</h2>
