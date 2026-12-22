@@ -539,7 +539,8 @@
   {
    "key": "footer-2",
    "section": "footer",
-   "text": "Terms, privacy and contact"
+   "text": "Terms, privacy and contact",
+   "keep": true
   },
   {
    "key": "footer-3",
@@ -554,12 +555,14 @@
   {
    "key": "page-title",
    "section": "page",
-   "text": "German with Ellen · Private German lessons"
+   "text": "German with Ellen · Private German lessons",
+   "keep": true
   },
   {
    "key": "page-description",
    "section": "page",
-   "text": "Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. Start with an intro class, save with 10 classes, or solve cases in the German Mystery Club."
+   "text": "Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. Start with an intro class, save with 10 classes, or solve cases in the German Mystery Club.",
+   "keep": true
   }
  ]
 }

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Labels every text on index.html so Ellen can change it through the app's connector (Muse).
 Run after editing index.html:  python3 tools/wording.py
-Keeps the labels that exist, adds missing ones, and writes wording.json (the list the connector reads)."""
+Keeps the labels that exist, adds missing ones, marks each box with the texts in it (data-w: the
+box goes when Ellen takes all of them away) and texts that must stay (keep), and writes wording.json (the list the connector reads)."""
 import html, json, re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 page = root / 'index.html'
@@ -26,10 +27,18 @@ def new(sec):
     used[sec] = used.get(sec, 0) + 1
     return f'{sec}-{used[sec]}'
 
+MEDIA = {'img', 'picture', 'input', 'form', 'video', 'iframe'}
 out, stack, items, i = [], [], {}, 0
-def add(key, sec, text):
+def add(key, sec, text, keep=False):
+    for s in stack: s['keys'].append(key)
     if key in items and items[key]['text'] != text: raise SystemExit(f'label {key} is on two different texts')
-    items[key] = {'key': key, 'section': sec, 'text': text}
+    items[key] = {'key': key, 'section': sec, 'text': text, **({'keep': True} if keep or must(stack) else {})}
+def must(st):  # form words the page can't work without, and the link to the legal page
+    return any(s['n'] in ('label', 'button') or re.match(r'say-|hello$', s['id']) or s['href'].endswith('/terms') for s in st)
+def close(s):
+    if s['keys'] and not s['key'] and not s['media'] and not s['sec'] and s['n'] not in ('body', 'main') and len(set(s['keys'])) <= 14 \
+       and not any(items[k].get('keep') for k in s['keys']):
+        out[s['at']] = out[s['at']][:-1] + f' data-w="{" ".join(dict.fromkeys(s["keys"]))}">'
 
 while i < len(toks):
     t = toks[i]
@@ -39,10 +48,14 @@ while i < len(toks):
     inline = bool(INLINE.fullmatch(t))
     if t.startswith('<') and not (inline and not t.startswith('</') and stack and not skip):
         n = name(t)
-        if t.startswith('</'): stack.pop()
+        t = re.sub(r' data-w="[^"]*"', '', t)
+        if n in MEDIA:
+            for s in stack: s['media'] = True
+        if t.startswith('</'): close(stack.pop())
         elif n not in VOID and not t.endswith('/>'):
             cls = (attr(t, 'class') or '').split()
-            stack.append({'at': len(out), 'n': n, 'sec': attr(t, 'data-s'), 'key': attr(t, 'data-t'),
+            stack.append({'keys': [], 'media': n in MEDIA, 'id': attr(t, 'id') or '', 'href': attr(t, 'href') or '',
+                          'at': len(out), 'n': n, 'sec': attr(t, 'data-s'), 'key': attr(t, 'data-t'),
                           'skip': n == 'svg' or bool({'tape', 'num', 'n', 'arrow', 'tick'} & set(cls))})
             if attr(t, 'data-tape'): add('tape', 'club', attr(t, 'data-tape'))
         out.append(t); i += 1; continue
@@ -65,8 +78,8 @@ body = ''.join(out)
 
 if 'data-t="page-title"' not in head: head = head.replace('<title>', '<title data-t="page-title">')
 if 'data-t="page-description"' not in head: head = head.replace('<meta name="description"', '<meta data-t="page-description" name="description"')
-add('page-title', 'page', plain(re.search(r'<title[^>]*>(.*?)</title>', head, re.S)[1]))
-add('page-description', 'page', html.unescape(re.search(r'name="description" content="([^"]*)"', head)[1]))
+add('page-title', 'page', plain(re.search(r'<title[^>]*>(.*?)</title>', head, re.S)[1]), True)
+add('page-description', 'page', html.unescape(re.search(r'name="description" content="([^"]*)"', head)[1]), True)
 page.write_text(head + body + '<script>' + script)
 secs = re.findall(r'<section[^>]*data-s="(\w+)"', body)
 (root / 'wording.json').write_text(json.dumps({'place': 'website', 'sections': ['top'] + secs, 'items': list(items.values())}, ensure_ascii=False, indent=1) + '\n')
