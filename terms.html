@@ -11,24 +11,25 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
 <style>
-:root{--apricot:#F4A261;--apricot-deep:#E8913E;--apricot-soft:#FFF0E0;--cream:#FFF8F0;--ink:#2D2D2D;--forest:#2B5F3A}
+:root{--f-heading:"Playfair Display",Georgia,serif;--f-body:"DM Sans",system-ui,sans-serif;--apricot:#F4A261;--apricot-deep:#E8913E;--apricot-soft:#FFF0E0;--cream:#FFF8F0;--ink:#2D2D2D;--forest:#2B5F3A}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.6;font-size:17px}
-h1,h2{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.02em;line-height:1.1;font-weight:700}
+body{font-family:var(--f-body);background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.6;font-size:17px}
+h1,h2{font-family:var(--f-heading);letter-spacing:-.02em;line-height:1.1;font-weight:700}
 h1{font-size:clamp(36px,7vw,54px)}
 h2{font-size:30px;margin-bottom:14px}
 h3{font-size:18px;margin:26px 0 8px}
 .wrap{max-width:720px;margin:0 auto;padding:0 24px}
 header{padding:20px 0 48px}
-.brand{display:inline-flex;align-items:center;gap:12px;font-family:"Playfair Display",serif;font-weight:700;font-size:19px;color:inherit;text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-heading);font-weight:700;font-size:19px;color:inherit;text-decoration:none}
 .logo{width:144px;height:144px;border-radius:32px;object-fit:cover;box-shadow:0 3px 0 var(--apricot-deep)}
 header{margin-bottom:0}
 header h1{margin:48px 0 14px}
 .jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .jump a{padding:9px 16px;border-radius:999px;background:var(--apricot-soft);font-weight:600;font-size:15px;color:inherit;text-decoration:none}
 .jump a:hover{background:var(--apricot)}
+main h2{scroll-margin-top:24px}
 section{padding:36px 0;border-top:1px solid rgba(45,45,45,.1)}
 p+p,p+ul,p+ol,ul+p,ol+p{margin-top:12px}
 ul,ol{padding-left:22px}
@@ -61,7 +62,7 @@ footer a{color:var(--ink);font-weight:600}
   </section>
   <section id="privacy">
     <h2>Privacy</h2>
-    <p>German with Ellen and the German Mystery Club are run by Elisabeth Ellen Becker (Ellen on this page). This is what the app knows about you, what it's for and who else handles it. Last updated 21 December 2026.</p>
+    <p>German with Ellen and the German Mystery Club are run by Elisabeth Ellen Becker (Ellen on this page). This is what the app knows about you, what it's for and who else handles it. Last updated 22 December 2026.</p>
     <h3>What the app stores</h3>
     <ul>
       <li><b>Your account:</b> name, email, password (scrambled, nobody can read it) and the name other members see.</li>
@@ -70,6 +71,7 @@ footer a{color:var(--ink);font-weight:600}
       <li><b>What you write:</b> forum posts, chat messages and reports.</li>
       <li><b>Payments:</b> what you paid and when. Your card details go to the payment company, never to us.</li>
       <li><b>The waitlist:</b> your name and email, if you join it.</li>
+      <li><b>Forms and quizzes on the websites:</b> what you type in and your quiz score, if you send one.</li>
     </ul>
     <p>It's used to run your lessons and the Club, to answer you, and to keep the forum and chat safe. There are no ads, and your data isn't sold.</p>
     <h3>Who can see it</h3>
@@ -83,7 +85,7 @@ footer a{color:var(--ink);font-weight:600}
       <li><b>Stripe</b> and <b>Lemon Squeezy</b> take payments. <b>TidyCal</b> takes lesson bookings.</li>
       <li><b>Google Fonts</b> supplies the lettering, so Google sees your internet address when a page loads.</li>
       <li><b>Anthropic</b> (the company behind the AI Claude) writes Lex's replies when you chat with her. It gets your messages to her and where you are in the case, not your name or email. Please don't tell Lex anything private. The app doesn't save that chat.</li>
-      <li><b>AI assistants Ellen uses</b>, such as Claude, can look up student, member, homework and forum information to help her run things.</li>
+      <li><b>AI assistants Ellen uses</b>, such as Muse (made by Meta) and Claude (made by Anthropic), can look up student, member, homework, purchase and forum information, Ellen's notes, chat messages and what people send through forms, to help her run things.</li>
     </ul>
     <p>Some of these companies are in the USA or may handle data there.</p>
     <h3>On your device</h3>

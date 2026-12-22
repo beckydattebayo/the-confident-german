@@ -33,9 +33,10 @@ PHOTOS = [
     ('img/club/desk.jpg', 'the wide detective picture above the Mystery Club section'),
     ('img/home.jpg', "app screen: home (upright phone picture; it shows in more than one place)"), ('img/materials.jpg', 'app screen: materials (upright phone picture; more than one place)'),
     ('img/lessons.jpg', 'app screen: lessons (upright phone picture)'), ('img/page.jpg', 'app screen: a page (upright phone picture)'),
+    ('img/club/harriet.webp', 'Lex, the round moving picture in the Mystery Club section (square; moving WebP or GIF, or a still photo)'),
 ]
 NOTES = ("The words in the parts are the built-in ones; Ellen may have changed them. Each part is [data-s=\"name\"] in the page, sections Ellen added are #s-… (css_id in list_website_sections). "
-         "Computer first; phone rules are at max-width 960px and 640px. The phone menu has only the buttons. .reveal parts fade in while scrolling. Lex's moving picture can't be swapped, only styled.")
+         "Computer first; phone rules are at max-width 960px and 640px. The phone menu has only the buttons. .reveal parts fade in while scrolling.")
 
 def built(names, html):
     for p, _ in names: assert p in html, f'{p} is not on the page'

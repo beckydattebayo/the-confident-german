@@ -1,1 +1,1 @@
-{ "version": 1, "include": ["/"], "exclude": [] }
+{"version": 1, "include": ["/*"], "exclude": ["/img/*", "/forms.js", "/forms.css", "/ellen.jpg", "/favicon.svg", "/apple-touch-icon.png", "/design.json", "/wording.json"]}

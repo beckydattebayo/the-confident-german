@@ -563,6 +563,12 @@
    "section": "page",
    "text": "Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. Start with an intro class, save with 10 classes, or solve cases in the German Mystery Club.",
    "keep": true
+  },
+  {
+   "key": "page-booking",
+   "section": "page",
+   "text": "mailto:elisabeth.ellen178@gmail.com?subject=German%20lessons",
+   "keep": true
   }
  ]
 }

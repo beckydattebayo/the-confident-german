@@ -80,6 +80,7 @@ if 'data-t="page-title"' not in head: head = head.replace('<title>', '<title dat
 if 'data-t="page-description"' not in head: head = head.replace('<meta name="description"', '<meta data-t="page-description" name="description"')
 add('page-title', 'page', plain(re.search(r'<title[^>]*>(.*?)</title>', head, re.S)[1]), True)
 add('page-description', 'page', html.unescape(re.search(r'name="description" content="([^"]*)"', head)[1]), True)
+add('page-booking', 'page', html.unescape(re.search(r'name="booking-link" content="([^"]*)"', head)[1]), True)  # where every Book button goes
 page.write_text(head + body + '<script>' + script)
 secs = re.findall(r'<section[^>]*data-s="(\w+)"', body)
 (root / 'wording.json').write_text(json.dumps({'place': 'website', 'sections': ['top'] + secs, 'items': list(items.values())}, ensure_ascii=False, indent=1) + '\n')

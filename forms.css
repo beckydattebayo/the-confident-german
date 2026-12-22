@@ -1,0 +1,28 @@
+/* Forms and quizzes Ellen made */
+.site-form{text-align:left;max-width:640px;margin:40px auto 0;padding:32px;border-radius:28px;background:var(--card);color:var(--ink);box-shadow:0 20px 40px -24px rgba(0,0,0,.45)}
+.page .site-form{margin-inline:0}
+.site-form h3{margin:0 0 8px;color:inherit;font-size:28px}
+.site-form label{display:block;margin-top:18px;font-weight:600;font-size:16px}
+.site-form [hidden]{display:none!important}
+.site-form :is(input:not([type=radio],[type=checkbox]),select,textarea){display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;font-size:17px;color:inherit;background:var(--cream);border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:12px;padding:13px 14px}
+.site-form.site-form select{appearance:none;-webkit-appearance:none;min-height:52px;padding-right:44px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(-45deg,transparent 50%,currentColor 50%);background-position:right 22px center,right 16px center;background-size:6px 6px;background-repeat:no-repeat}
+.site-form textarea{resize:vertical}
+.site-form :is(input,select,textarea):focus-visible{outline:3px solid var(--apricot-deep);outline-offset:2px}
+.site-form [aria-invalid]{border-color:#b3261e;border-width:2px}
+.site-form fieldset{border:0;padding:0;margin:26px 0 0;min-width:0}
+.site-form legend{padding:0;font-weight:700;font-size:19px}
+.site-form .pick{display:flex;gap:12px;align-items:center;margin-top:10px;font-weight:500;cursor:pointer}
+.site-form fieldset .pick{padding:12px 14px;border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:12px}
+.site-form .pick input{width:20px;height:20px;flex:none;margin:0;accent-color:var(--ink)}
+.site-form .pick.right{background:#dcefdc;border-color:#2b5f3a;color:#1d4227}
+.site-form .pick.wrong{background:#f8dcd8;border-color:#b3261e;color:#7a1a14}
+.site-form .pick.right span::after{content:" ✓"}
+.site-form .pick.wrong span::after{content:" ✗"}
+.site-form p{margin:10px 0 0;color:inherit;font-size:17px;max-width:none}
+.site-form .form-error{color:#8f1e18;font-weight:700}
+.site-form p:empty{display:none}
+.site-form .btn{margin-top:24px}
+.site-form .form-done{margin-top:24px;outline:0}
+.site-form .score{font-weight:700;font-size:22px}
+.site-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (max-width:640px){.site-form{padding:24px 20px}}
