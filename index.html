@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>German with Ellen · Private German lessons</title>
-<meta name="description" content="Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. Start with an intro class, save with 10 classes, or solve cases in the German Mystery Club." />
+<title data-t="page-title">German with Ellen · Private German lessons</title>
+<meta data-t="page-description" name="description" content="Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. Start with an intro class, save with 10 classes, or solve cases in the German Mystery Club." />
 <meta name="theme-color" content="#F4A261" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -84,6 +84,7 @@ section{position:relative}
 h2{font-size:clamp(38px,5vw,60px)}
 .sub{font-size:19px;color:rgba(45,45,45,.68);max-width:620px}
 .center .sub{margin:18px auto 0}
+.extra-btn{margin-top:32px}
 
 .problem{background:#fff}
 .problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
@@ -250,70 +251,70 @@ footer a{font-weight:600;color:var(--ink)}
 </head>
 <body class="grain">
 
-<nav id="nav">
+<nav id="nav" data-s="menu">
   <div class="wrap">
-    <a class="brand" href="#top"><img class="logo" src="ellen.jpg" alt="" width="144" height="144" /><span>German with Ellen</span></a>
+    <a class="brand" href="#top"><img class="logo" src="ellen.jpg" alt="" width="144" height="144" /><span data-t="menu-1">German with Ellen</span></a>
     <div class="navlinks">
-      <a class="l" href="#app">The app</a>
-      <a class="l" href="#mystery-club">Mystery Club</a>
-      <a class="l" href="#prices">Prices</a>
-      <a class="l" href="#about">About Ellen</a>
-      <a class="btn btn-pop book" href="#">Book a lesson</a>
+      <a class="l" href="#app" data-t="menu-2">The app</a>
+      <a class="l" href="#mystery-club" data-t="menu-3">Mystery Club</a>
+      <a class="l" href="#prices" data-t="menu-4">Prices</a>
+      <a class="l" href="#about" data-t="menu-5">About Ellen</a>
+      <a class="btn btn-pop book" href="#" data-t="menu-6">Book a lesson</a>
     </div>
   </div>
 </nav>
 
-<header class="hero" id="top">
+<header class="hero" id="top" data-s="top">
   <div class="blob" style="width:520px;height:520px;background:var(--apricot);top:-160px;right:-120px"></div>
   <div class="blob" style="width:380px;height:380px;background:#cfe3d4;bottom:-120px;left:-120px;animation-delay:-6s"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="chip rise"><span class="dot"></span>Private German lessons online · A1 to C1</span>
-      <h1 class="rise" style="animation-delay:.08s">Speak German like you <em>mean&nbsp;it.</em></h1>
-      <p class="lead rise" style="animation-delay:.16s">1-on-1 lessons with Ellen, built around what you actually need to say. Between lessons, your own app keeps your classes, lessons and materials in your pocket.</p>
+      <span class="chip rise"><span class="dot"></span><x-t data-t="top-1">Private German lessons online · A1 to C1</x-t></span>
+      <h1 class="rise" style="animation-delay:.08s" data-t="top-2">Speak German like you <em>mean&nbsp;it.</em></h1>
+      <p class="lead rise" style="animation-delay:.16s" data-t="top-3">1-on-1 lessons with Ellen, built around what you actually need to say. Between lessons, your own app keeps your classes, lessons and materials in your pocket.</p>
       <div class="cta-row rise" style="animation-delay:.24s">
-        <a class="btn btn-pop book" href="#">Book your first lesson <span class="arrow">→</span></a>
-        <a class="btn btn-ghost" href="#app">See the app</a>
+        <a class="btn btn-pop book" href="#"><x-t data-t="top-4">Book your first lesson</x-t> <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#app" data-t="top-5">See the app</a>
       </div>
       <div class="facts rise" style="animation-delay:.32s">
-        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>1-on-1, just you and Ellen</span>
-        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>App included</span>
-        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>From €15 a lesson</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="top-6">1-on-1, just you and Ellen</x-t></span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="top-7">App included</x-t></span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="top-8">From €15 a lesson</x-t></span>
       </div>
     </div>
     <div class="stage rise" style="animation-delay:.2s">
       <div class="phone back"><img src="img/materials.jpg" alt="The Materials tab in the student app: worksheets and role-play cards sorted by topic" /></div>
       <div class="phone front"><img src="img/home.jpg" alt="The student app home screen: progress ring, next 1-on-1 class with a Join button, and a message from Ellen" /></div>
-      <div class="floater" style="left:4%;top:16%"><span class="tick">✓</span>Ordering at a café</div>
-      <div class="floater" style="right:0;bottom:14%;animation-delay:-3s">🎥 Join class</div>
+      <div class="floater" style="left:4%;top:16%"><span class="tick">✓</span><x-t data-t="top-9">Ordering at a café</x-t></div>
+      <div class="floater" style="right:0;bottom:14%;animation-delay:-3s" data-t="top-10">🎥 Join class</div>
     </div>
   </div>
 </header>
 
-<section class="problem pad">
+<section class="problem pad" data-s="freeze">
   <div class="wrap problem-grid">
     <div class="reveal">
-      <p class="eyebrow">Sound familiar?</p>
-      <h2 style="margin:16px 0 28px">You understand German. Then someone talks to you and you <em>freeze.</em></h2>
-      <p>You've done the grammar. You've kept the app streak going. You can read a menu, maybe even an article. But the moment someone speaks to you in German, your mind goes blank.</p>
-      <p><strong>That's not a knowledge problem. It's a confidence problem.</strong> You fix it by speaking, a lot, somewhere it's safe to get it wrong, get corrected and try again.</p>
+      <p class="eyebrow" data-t="freeze-1">Sound familiar?</p>
+      <h2 style="margin:16px 0 28px" data-t="freeze-2">You understand German. Then someone talks to you and you <em>freeze.</em></h2>
+      <p data-t="freeze-3">You've done the grammar. You've kept the app streak going. You can read a menu, maybe even an article. But the moment someone speaks to you in German, your mind goes blank.</p>
+      <p data-t="freeze-4"><strong>That's not a knowledge problem. It's a confidence problem.</strong> You fix it by speaking, a lot, somewhere it's safe to get it wrong, get corrected and try again.</p>
     </div>
     <div class="freeze reveal" style="padding-top:40px">
-      <div class="bubble">Hallo! Was darf's sein?</div>
+      <div class="bubble" data-t="freeze-5">Hallo! Was darf's sein?</div>
       <div class="bubble me typing"><i></i><i></i><i></i></div>
-      <div class="bubble">…Möchten Sie bestellen?</div>
-      <div class="bubble me">Ähm… sorry, do you speak English?</div>
-      <div class="bubble" style="background:var(--apricot-soft);font-weight:600">In your lessons with Ellen, that's the conversation you practise until it's easy.</div>
+      <div class="bubble" data-t="freeze-6">…Möchten Sie bestellen?</div>
+      <div class="bubble me" data-t="freeze-7">Ähm… sorry, do you speak English?</div>
+      <div class="bubble" style="background:var(--apricot-soft);font-weight:600" data-t="freeze-8">In your lessons with Ellen, that's the conversation you practise until it's easy.</div>
     </div>
   </div>
 </section>
 
-<section class="app pad" id="app">
+<section class="app pad" id="app" data-s="app">
   <div class="wrap">
     <div class="center reveal">
-      <p class="eyebrow">What you won't get anywhere else</p>
-      <h2 style="margin-top:16px">Every student gets their own app.</h2>
-      <p class="sub">Most tutors send you a link and a PDF. Ellen gives you a place where your whole course lives, on your phone, between lessons.</p>
+      <p class="eyebrow" data-t="app-1">What you won't get anywhere else</p>
+      <h2 style="margin-top:16px" data-t="app-2">Every student gets their own app.</h2>
+      <p class="sub" data-t="app-3">Most tutors send you a link and a PDF. Ellen gives you a place where your whole course lives, on your phone, between lessons.</p>
     </div>
     <div class="app-grid">
       <div class="sticky"><div class="phone"><div class="spacer"></div>
@@ -325,26 +326,26 @@ footer a{font-weight:600;color:var(--ink)}
       <div>
         <div class="feat on" data-k="0">
           <div class="num">1</div>
-          <h3>Your next lesson, one tap away</h3>
-          <p>See when your next 1-on-1 is and join the video call straight from the app. Messages from Ellen land here too, so you never dig through emails.</p>
+          <h3 data-t="app-4">Your next lesson, one tap away</h3>
+          <p data-t="app-5">See when your next 1-on-1 is and join the video call straight from the app. Messages from Ellen land here too, so you never dig through emails.</p>
           <div class="phone mob"><img src="img/home.jpg" alt="Home screen with the next class and a message from Ellen" /></div>
         </div>
         <div class="feat" data-k="1">
           <div class="num">2</div>
-          <h3>Watch your level fill up</h3>
-          <p>Your level is split into real-life topics: ordering at a café, making plans, talking about your job. Tick each one off and your progress ring grows.</p>
+          <h3 data-t="app-6">Watch your level fill up</h3>
+          <p data-t="app-7">Your level is split into real-life topics: ordering at a café, making plans, talking about your job. Tick each one off and your progress ring grows.</p>
           <div class="phone mob"><img src="img/lessons.jpg" alt="Lessons tab with topics ticked off" /></div>
         </div>
         <div class="feat" data-k="2">
           <div class="num">3</div>
-          <h3>Materials made for your lessons</h3>
-          <p>Worksheets, vocab lists, dialogues and role-play cards, sorted by topic and tagged so you can search them. Swipe through what's up next for your level.</p>
+          <h3 data-t="app-8">Materials made for your lessons</h3>
+          <p data-t="app-9">Worksheets, vocab lists, dialogues and role-play cards, sorted by topic and tagged so you can search them. Swipe through what's up next for your level.</p>
           <div class="phone mob"><img src="img/materials.jpg" alt="Materials tab with swipeable cards" /></div>
         </div>
         <div class="feat" data-k="3">
           <div class="num">4</div>
-          <h3>Keep it, print it, take it with you</h3>
-          <p>Open any page and save it as a PDF, with related material right underneath. Add the app to your home screen and you stay signed in.</p>
+          <h3 data-t="app-10">Keep it, print it, take it with you</h3>
+          <p data-t="app-11">Open any page and save it as a PDF, with related material right underneath. Add the app to your home screen and you stay signed in.</p>
           <div class="phone mob"><img src="img/page.jpg" alt="A role-play card page with Save as PDF and related materials" /></div>
         </div>
       </div>
@@ -352,125 +353,125 @@ footer a{font-weight:600;color:var(--ink)}
   </div>
 </section>
 
-<section class="pad">
+<section class="pad" data-s="how">
   <div class="wrap">
     <div class="center reveal">
-      <p class="eyebrow">How it works</p>
-      <h2 style="margin-top:16px">Three steps. Then you talk.</h2>
+      <p class="eyebrow" data-t="how-1">How it works</p>
+      <h2 style="margin-top:16px" data-t="how-2">Three steps. Then you talk.</h2>
     </div>
     <div class="steps">
-      <div class="card step reveal"><div class="n">1</div><h3>Book a lesson</h3><p>Get in touch, tell Ellen your level and what you want to be able to say, and pick a time.</p></div>
-      <div class="card step reveal" style="transition-delay:.08s"><div class="n">2</div><h3>Get your app</h3><p>Ellen sends you a sign-in link. Your classes, lessons and materials are waiting for you.</p></div>
-      <div class="card step reveal" style="transition-delay:.16s"><div class="n">3</div><h3>Speak, then practise</h3><p>Speak German in every lesson. Use the app between lessons so nothing slips away.</p></div>
+      <div class="card step reveal"><div class="n">1</div><h3 data-t="how-3">Book a lesson</h3><p data-t="how-4">Get in touch, tell Ellen your level and what you want to be able to say, and pick a time.</p></div>
+      <div class="card step reveal" style="transition-delay:.08s"><div class="n">2</div><h3 data-t="how-5">Get your app</h3><p data-t="how-6">Ellen sends you a sign-in link. Your classes, lessons and materials are waiting for you.</p></div>
+      <div class="card step reveal" style="transition-delay:.16s"><div class="n">3</div><h3 data-t="how-7">Speak, then practise</h3><p data-t="how-8">Speak German in every lesson. Use the app between lessons so nothing slips away.</p></div>
     </div>
   </div>
 </section>
 
-<section class="gmc" id="mystery-club">
-  <div class="tape a" aria-hidden="true"><div><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span></div></div>
+<section class="gmc" id="mystery-club" data-s="club">
+  <div class="tape a" aria-hidden="true"><div data-tape="Do not cross - unless you're in the club"><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span></div></div>
   <div class="desk"><img src="img/club/desk.jpg" alt="A detective and a German shepherd at a desk with a case file that says Learning German, Case by Case" /></div>
   <div class="wrap">
     <div class="gmc-intro">
       <div class="reveal">
-        <p class="eyebrow type">Founded by Ellen</p>
-        <h2 style="margin-top:16px">German Mystery Club</h2>
-        <p class="big">Ellen is also the founder of the German Mystery Club, where you learn German by solving cases. Read the clues, work out what happened, and practise your German while you're busy catching someone.</p>
+        <p class="eyebrow type" data-t="club-1">Founded by Ellen</p>
+        <h2 style="margin-top:16px" data-t="club-2">German Mystery Club</h2>
+        <p class="big" data-t="club-3">Ellen is also the founder of the German Mystery Club, where you learn German by solving cases. Read the clues, work out what happened, and practise your German while you're busy catching someone.</p>
       </div>
-      <figure class="harriet reveal"><picture><source srcset="img/club/harriet-still.jpg" media="(prefers-reduced-motion: reduce)" /><img src="img/club/harriet.webp" alt="Harriet the German shepherd" loading="lazy" width="512" height="512" /></picture><figcaption class="type">Harriet, on the case</figcaption></figure>
+      <figure class="harriet reveal"><picture><source srcset="img/club/harriet-still.jpg" media="(prefers-reduced-motion: reduce)" /><img src="img/club/harriet.webp" alt="Harriet the German shepherd" loading="lazy" width="512" height="512" /></picture><figcaption class="type" data-t="club-4">Harriet, on the case</figcaption></figure>
     </div>
     <div class="board reveal">
       <svg class="string" viewBox="0 0 1100 90" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M178 52 Q365 80 550 52 Q735 80 922 52"/></svg>
-      <div class="file"><p class="type">Exhibit A</p><h3>Read the clues</h3><p>Every case is written in German. Open the file and find out what happened.</p></div>
-      <div class="file"><p class="type">Exhibit B</p><h3>Question everything</h3><p>Stuck? Ask Harriet, or swap theories with other members in the forum.</p></div>
-      <div class="file"><p class="type">Exhibit C</p><h3>Close the case</h3><p>Send in your answers, collect your points and climb the leaderboard.</p></div>
+      <div class="file"><p class="type" data-t="club-5">Exhibit A</p><h3 data-t="club-6">Read the clues</h3><p data-t="club-7">Every case is written in German. Open the file and find out what happened.</p></div>
+      <div class="file"><p class="type" data-t="club-8">Exhibit B</p><h3 data-t="club-9">Question everything</h3><p data-t="club-10">Stuck? Ask Harriet, or swap theories with other members in the forum.</p></div>
+      <div class="file"><p class="type" data-t="club-11">Exhibit C</p><h3 data-t="club-12">Close the case</h3><p data-t="club-13">Send in your answers, collect your points and climb the leaderboard.</p></div>
     </div>
     <div class="free reveal">
       <div>
-        <h3>Book a private class, solve a case for free.</h3>
-        <p>Everyone who books a private class with Ellen gets one German Mystery Club case, on the house.</p>
-        <a class="btn btn-tape book" href="#">Book a class, get your case <span class="arrow">→</span></a>
+        <h3 data-t="club-14">Book a private class, solve a case for free.</h3>
+        <p data-t="club-15">Everyone who books a private class with Ellen gets one German Mystery Club case, on the house.</p>
+        <a class="btn btn-tape book" href="#"><x-t data-t="club-16">Book a class, get your case</x-t> <span class="arrow">→</span></a>
       </div>
-      <div class="stamp type" aria-hidden="true">Free<br>case</div>
+      <div class="stamp type" aria-hidden="true" data-t="club-17">Free<br>case</div>
     </div>
   </div>
-  <div class="tape b" aria-hidden="true"><div><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span></div></div>
-  <div class="tape c" aria-hidden="true"><div><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span></div></div>
+  <div class="tape b" aria-hidden="true"><div data-tape="Do not cross - unless you're in the club"><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span></div></div>
+  <div class="tape c" aria-hidden="true"><div data-tape="Do not cross - unless you're in the club"><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span><span class="type">Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; Do not cross - unless you're in the club &nbsp;✕&nbsp; </span></div></div>
 </section>
 
-<section class="pad" id="prices">
+<section class="pad" id="prices" data-s="prices">
   <div class="wrap">
     <div class="center reveal">
-      <p class="eyebrow">Prices</p>
-      <h2 style="margin-top:16px">Three ways to start.</h2>
-      <p class="sub" style="text-wrap:balance">Meet Ellen in an intro class, save with 10 classes, or learn by solving cases.</p>
+      <p class="eyebrow" data-t="prices-1">Prices</p>
+      <h2 style="margin-top:16px" data-t="prices-2">Three ways to start.</h2>
+      <p class="sub" style="text-wrap:balance" data-t="prices-3">Meet Ellen in an intro class, save with 10 classes, or learn by solving cases.</p>
     </div>
     <div class="prices">
       <div class="card price reveal">
-        <h3>Intro class</h3>
-        <div class="amount"><b>€18</b></div>
-        <p class="note">Your first private class with Ellen.</p>
+        <h3 data-t="prices-4">Intro class</h3>
+        <div class="amount"><b data-t="prices-5">€18</b></div>
+        <p class="note" data-t="prices-6">Your first private class with Ellen.</p>
         <ul>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>1-on-1 with Ellen, online</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Every level, A1 to C1</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Your own student app</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>One Mystery Club case, free</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-7">1-on-1 with Ellen, online</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-8">Every level, A1 to C1</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-9">Your own student app</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-10">One Mystery Club case, free</x-t></li>
         </ul>
-        <a class="btn btn-forest book" href="#">Book an intro class</a>
+        <a class="btn btn-forest book" href="#" data-t="prices-11">Book an intro class</a>
       </div>
       <div class="card price best reveal" style="transition-delay:.08s">
-        <span class="tag">Save €30</span>
-        <h3>10 classes</h3>
-        <div class="amount"><b>€15</b><span>/ class</span></div>
-        <p class="note">€150 for 10 private classes.</p>
+        <span class="tag" data-t="prices-12">Save €30</span>
+        <h3 data-t="prices-13">10 classes</h3>
+        <div class="amount"><b data-t="prices-14">€15</b><span data-t="prices-15">/ class</span></div>
+        <p class="note" data-t="prices-16">€150 for 10 private classes.</p>
         <ul>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>1-on-1 with Ellen, online</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Every level, A1 to C1</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Your own student app</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>One Mystery Club case, free</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-17">1-on-1 with Ellen, online</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-18">Every level, A1 to C1</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-19">Your own student app</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-20">One Mystery Club case, free</x-t></li>
         </ul>
-        <a class="btn btn-pop book" href="#">Book 10 classes</a>
+        <a class="btn btn-pop book" href="#" data-t="prices-21">Book 10 classes</a>
       </div>
       <div class="card price club reveal" style="transition-delay:.16s">
-        <h3>German Mystery Club</h3>
-        <div class="amount"><b>€10</b><span>/ month</span></div>
-        <p class="note">Or €100 for a whole year.</p>
+        <h3 data-t="prices-22">German Mystery Club</h3>
+        <div class="amount"><b data-t="prices-23">€10</b><span data-t="prices-24">/ month</span></div>
+        <p class="note" data-t="prices-25">Or €100 for a whole year.</p>
         <ul>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Mystery cases in German</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Harriet to help when you're stuck</li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Forum, chat and leaderboard</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-26">Mystery cases in German</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-27">Harriet to help when you're stuck</x-t></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><x-t data-t="prices-28">Forum, chat and leaderboard</x-t></li>
         </ul>
-        <a class="btn btn-tape" id="club-join" href="#">Join the Club</a>
+        <a class="btn btn-tape" id="club-join" href="#" data-t="prices-29">Join the Club</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="about pad" id="about">
+<section class="about pad" id="about" data-s="about">
   <div class="wrap about-grid">
     <div class="portrait reveal"><img src="img/ellen-portrait.jpg" alt="Ellen" loading="lazy" width="965" height="1280" /></div>
     <div class="reveal">
-      <p class="eyebrow">Your teacher</p>
-      <h2 style="margin-top:16px">Hi, this is Ellen.</h2>
-      <p>Ellen is a German linguist who teaches every level from A1 to C1, one student at a time.</p>
-      <p>She's also the founder of the <a href="#mystery-club" style="font-weight:700;color:var(--forest);text-decoration:underline;text-underline-offset:3px">German Mystery Club</a>, where you learn German by solving cases.</p>
-      <div class="langs"><span>🇩🇪 German</span><span>🇬🇧 English</span><span>🇫🇷 French</span><span>Some Russian</span><span>Some Norwegian</span></div>
+      <p class="eyebrow" data-t="about-1">Your teacher</p>
+      <h2 style="margin-top:16px" data-t="about-2">Hi, this is Ellen.</h2>
+      <p data-t="about-3">Ellen is a German linguist who teaches every level from A1 to C1, one student at a time.</p>
+      <p><x-t data-t="about-4">She's also the founder of the</x-t> <a href="#mystery-club" style="font-weight:700;color:var(--forest);text-decoration:underline;text-underline-offset:3px" data-t="about-5">German Mystery Club</a><x-t data-t="about-6">, where you learn German by solving cases.</x-t></p>
+      <div class="langs"><span data-t="about-7">🇩🇪 German</span><span data-t="about-8">🇬🇧 English</span><span data-t="about-9">🇫🇷 French</span><span data-t="about-10">Some Russian</span><span data-t="about-11">Some Norwegian</span></div>
     </div>
   </div>
 </section>
 
-<section class="final pad center">
+<section class="final pad center" data-s="final">
   <div class="blob" style="width:460px;height:460px;background:#fff;opacity:.35;top:-180px;left:10%"></div>
   <div class="wrap reveal" style="position:relative">
-    <h2>Your German is better than you think.</h2>
-    <p>Let's prove it. Your first lesson is all it takes to feel the difference.</p>
-    <a class="btn btn-forest book" href="#">Book your first lesson <span class="arrow">→</span></a>
+    <h2 data-t="final-1">Your German is better than you think.</h2>
+    <p data-t="final-2">Let's prove it. Your first lesson is all it takes to feel the difference.</p>
+    <a class="btn btn-forest book" href="#"><x-t data-t="final-3">Book your first lesson</x-t> <span class="arrow">→</span></a>
   </div>
 </section>
 
-<footer>
+<footer data-s="footer">
   <div class="wrap">
-    <span>© 2026 German with Ellen · <a href="/terms">Terms, privacy and contact</a></span>
-    <span>Already a student? <a href="https://confident-german-app.pages.dev">Sign in to your app →</a></span>
+    <span><x-t data-t="footer-1">© 2026 German with Ellen ·</x-t> <a href="/terms" data-t="footer-2">Terms, privacy and contact</a></span>
+    <span><x-t data-t="footer-3">Already a student?</x-t> <a href="https://confident-german-app.pages.dev" data-t="footer-4">Sign in to your app →</a></span>
   </div>
 </footer>
 

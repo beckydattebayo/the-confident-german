@@ -1,0 +1,565 @@
+{
+ "place": "website",
+ "sections": [
+  "top",
+  "freeze",
+  "app",
+  "how",
+  "club",
+  "prices",
+  "about",
+  "final"
+ ],
+ "items": [
+  {
+   "key": "menu-1",
+   "section": "menu",
+   "text": "German with Ellen"
+  },
+  {
+   "key": "menu-2",
+   "section": "menu",
+   "text": "The app"
+  },
+  {
+   "key": "menu-3",
+   "section": "menu",
+   "text": "Mystery Club"
+  },
+  {
+   "key": "menu-4",
+   "section": "menu",
+   "text": "Prices"
+  },
+  {
+   "key": "menu-5",
+   "section": "menu",
+   "text": "About Ellen"
+  },
+  {
+   "key": "menu-6",
+   "section": "menu",
+   "text": "Book a lesson"
+  },
+  {
+   "key": "top-1",
+   "section": "top",
+   "text": "Private German lessons online · A1 to C1"
+  },
+  {
+   "key": "top-2",
+   "section": "top",
+   "text": "Speak German like you *mean it.*"
+  },
+  {
+   "key": "top-3",
+   "section": "top",
+   "text": "1-on-1 lessons with Ellen, built around what you actually need to say. Between lessons, your own app keeps your classes, lessons and materials in your pocket."
+  },
+  {
+   "key": "top-4",
+   "section": "top",
+   "text": "Book your first lesson"
+  },
+  {
+   "key": "top-5",
+   "section": "top",
+   "text": "See the app"
+  },
+  {
+   "key": "top-6",
+   "section": "top",
+   "text": "1-on-1, just you and Ellen"
+  },
+  {
+   "key": "top-7",
+   "section": "top",
+   "text": "App included"
+  },
+  {
+   "key": "top-8",
+   "section": "top",
+   "text": "From €15 a lesson"
+  },
+  {
+   "key": "top-9",
+   "section": "top",
+   "text": "Ordering at a café"
+  },
+  {
+   "key": "top-10",
+   "section": "top",
+   "text": "🎥 Join class"
+  },
+  {
+   "key": "freeze-1",
+   "section": "freeze",
+   "text": "Sound familiar?"
+  },
+  {
+   "key": "freeze-2",
+   "section": "freeze",
+   "text": "You understand German. Then someone talks to you and you *freeze.*"
+  },
+  {
+   "key": "freeze-3",
+   "section": "freeze",
+   "text": "You've done the grammar. You've kept the app streak going. You can read a menu, maybe even an article. But the moment someone speaks to you in German, your mind goes blank."
+  },
+  {
+   "key": "freeze-4",
+   "section": "freeze",
+   "text": "**That's not a knowledge problem. It's a confidence problem.** You fix it by speaking, a lot, somewhere it's safe to get it wrong, get corrected and try again."
+  },
+  {
+   "key": "freeze-5",
+   "section": "freeze",
+   "text": "Hallo! Was darf's sein?"
+  },
+  {
+   "key": "freeze-6",
+   "section": "freeze",
+   "text": "…Möchten Sie bestellen?"
+  },
+  {
+   "key": "freeze-7",
+   "section": "freeze",
+   "text": "Ähm… sorry, do you speak English?"
+  },
+  {
+   "key": "freeze-8",
+   "section": "freeze",
+   "text": "In your lessons with Ellen, that's the conversation you practise until it's easy."
+  },
+  {
+   "key": "app-1",
+   "section": "app",
+   "text": "What you won't get anywhere else"
+  },
+  {
+   "key": "app-2",
+   "section": "app",
+   "text": "Every student gets their own app."
+  },
+  {
+   "key": "app-3",
+   "section": "app",
+   "text": "Most tutors send you a link and a PDF. Ellen gives you a place where your whole course lives, on your phone, between lessons."
+  },
+  {
+   "key": "app-4",
+   "section": "app",
+   "text": "Your next lesson, one tap away"
+  },
+  {
+   "key": "app-5",
+   "section": "app",
+   "text": "See when your next 1-on-1 is and join the video call straight from the app. Messages from Ellen land here too, so you never dig through emails."
+  },
+  {
+   "key": "app-6",
+   "section": "app",
+   "text": "Watch your level fill up"
+  },
+  {
+   "key": "app-7",
+   "section": "app",
+   "text": "Your level is split into real-life topics: ordering at a café, making plans, talking about your job. Tick each one off and your progress ring grows."
+  },
+  {
+   "key": "app-8",
+   "section": "app",
+   "text": "Materials made for your lessons"
+  },
+  {
+   "key": "app-9",
+   "section": "app",
+   "text": "Worksheets, vocab lists, dialogues and role-play cards, sorted by topic and tagged so you can search them. Swipe through what's up next for your level."
+  },
+  {
+   "key": "app-10",
+   "section": "app",
+   "text": "Keep it, print it, take it with you"
+  },
+  {
+   "key": "app-11",
+   "section": "app",
+   "text": "Open any page and save it as a PDF, with related material right underneath. Add the app to your home screen and you stay signed in."
+  },
+  {
+   "key": "how-1",
+   "section": "how",
+   "text": "How it works"
+  },
+  {
+   "key": "how-2",
+   "section": "how",
+   "text": "Three steps. Then you talk."
+  },
+  {
+   "key": "how-3",
+   "section": "how",
+   "text": "Book a lesson"
+  },
+  {
+   "key": "how-4",
+   "section": "how",
+   "text": "Get in touch, tell Ellen your level and what you want to be able to say, and pick a time."
+  },
+  {
+   "key": "how-5",
+   "section": "how",
+   "text": "Get your app"
+  },
+  {
+   "key": "how-6",
+   "section": "how",
+   "text": "Ellen sends you a sign-in link. Your classes, lessons and materials are waiting for you."
+  },
+  {
+   "key": "how-7",
+   "section": "how",
+   "text": "Speak, then practise"
+  },
+  {
+   "key": "how-8",
+   "section": "how",
+   "text": "Speak German in every lesson. Use the app between lessons so nothing slips away."
+  },
+  {
+   "key": "tape",
+   "section": "club",
+   "text": "Do not cross - unless you're in the club"
+  },
+  {
+   "key": "club-1",
+   "section": "club",
+   "text": "Founded by Ellen"
+  },
+  {
+   "key": "club-2",
+   "section": "club",
+   "text": "German Mystery Club"
+  },
+  {
+   "key": "club-3",
+   "section": "club",
+   "text": "Ellen is also the founder of the German Mystery Club, where you learn German by solving cases. Read the clues, work out what happened, and practise your German while you're busy catching someone."
+  },
+  {
+   "key": "club-4",
+   "section": "club",
+   "text": "Harriet, on the case"
+  },
+  {
+   "key": "club-5",
+   "section": "club",
+   "text": "Exhibit A"
+  },
+  {
+   "key": "club-6",
+   "section": "club",
+   "text": "Read the clues"
+  },
+  {
+   "key": "club-7",
+   "section": "club",
+   "text": "Every case is written in German. Open the file and find out what happened."
+  },
+  {
+   "key": "club-8",
+   "section": "club",
+   "text": "Exhibit B"
+  },
+  {
+   "key": "club-9",
+   "section": "club",
+   "text": "Question everything"
+  },
+  {
+   "key": "club-10",
+   "section": "club",
+   "text": "Stuck? Ask Harriet, or swap theories with other members in the forum."
+  },
+  {
+   "key": "club-11",
+   "section": "club",
+   "text": "Exhibit C"
+  },
+  {
+   "key": "club-12",
+   "section": "club",
+   "text": "Close the case"
+  },
+  {
+   "key": "club-13",
+   "section": "club",
+   "text": "Send in your answers, collect your points and climb the leaderboard."
+  },
+  {
+   "key": "club-14",
+   "section": "club",
+   "text": "Book a private class, solve a case for free."
+  },
+  {
+   "key": "club-15",
+   "section": "club",
+   "text": "Everyone who books a private class with Ellen gets one German Mystery Club case, on the house."
+  },
+  {
+   "key": "club-16",
+   "section": "club",
+   "text": "Book a class, get your case"
+  },
+  {
+   "key": "club-17",
+   "section": "club",
+   "text": "Free\ncase"
+  },
+  {
+   "key": "prices-1",
+   "section": "prices",
+   "text": "Prices"
+  },
+  {
+   "key": "prices-2",
+   "section": "prices",
+   "text": "Three ways to start."
+  },
+  {
+   "key": "prices-3",
+   "section": "prices",
+   "text": "Meet Ellen in an intro class, save with 10 classes, or learn by solving cases."
+  },
+  {
+   "key": "prices-4",
+   "section": "prices",
+   "text": "Intro class"
+  },
+  {
+   "key": "prices-5",
+   "section": "prices",
+   "text": "€18"
+  },
+  {
+   "key": "prices-6",
+   "section": "prices",
+   "text": "Your first private class with Ellen."
+  },
+  {
+   "key": "prices-7",
+   "section": "prices",
+   "text": "1-on-1 with Ellen, online"
+  },
+  {
+   "key": "prices-8",
+   "section": "prices",
+   "text": "Every level, A1 to C1"
+  },
+  {
+   "key": "prices-9",
+   "section": "prices",
+   "text": "Your own student app"
+  },
+  {
+   "key": "prices-10",
+   "section": "prices",
+   "text": "One Mystery Club case, free"
+  },
+  {
+   "key": "prices-11",
+   "section": "prices",
+   "text": "Book an intro class"
+  },
+  {
+   "key": "prices-12",
+   "section": "prices",
+   "text": "Save €30"
+  },
+  {
+   "key": "prices-13",
+   "section": "prices",
+   "text": "10 classes"
+  },
+  {
+   "key": "prices-14",
+   "section": "prices",
+   "text": "€15"
+  },
+  {
+   "key": "prices-15",
+   "section": "prices",
+   "text": "/ class"
+  },
+  {
+   "key": "prices-16",
+   "section": "prices",
+   "text": "€150 for 10 private classes."
+  },
+  {
+   "key": "prices-17",
+   "section": "prices",
+   "text": "1-on-1 with Ellen, online"
+  },
+  {
+   "key": "prices-18",
+   "section": "prices",
+   "text": "Every level, A1 to C1"
+  },
+  {
+   "key": "prices-19",
+   "section": "prices",
+   "text": "Your own student app"
+  },
+  {
+   "key": "prices-20",
+   "section": "prices",
+   "text": "One Mystery Club case, free"
+  },
+  {
+   "key": "prices-21",
+   "section": "prices",
+   "text": "Book 10 classes"
+  },
+  {
+   "key": "prices-22",
+   "section": "prices",
+   "text": "German Mystery Club"
+  },
+  {
+   "key": "prices-23",
+   "section": "prices",
+   "text": "€10"
+  },
+  {
+   "key": "prices-24",
+   "section": "prices",
+   "text": "/ month"
+  },
+  {
+   "key": "prices-25",
+   "section": "prices",
+   "text": "Or €100 for a whole year."
+  },
+  {
+   "key": "prices-26",
+   "section": "prices",
+   "text": "Mystery cases in German"
+  },
+  {
+   "key": "prices-27",
+   "section": "prices",
+   "text": "Harriet to help when you're stuck"
+  },
+  {
+   "key": "prices-28",
+   "section": "prices",
+   "text": "Forum, chat and leaderboard"
+  },
+  {
+   "key": "prices-29",
+   "section": "prices",
+   "text": "Join the Club"
+  },
+  {
+   "key": "about-1",
+   "section": "about",
+   "text": "Your teacher"
+  },
+  {
+   "key": "about-2",
+   "section": "about",
+   "text": "Hi, this is Ellen."
+  },
+  {
+   "key": "about-3",
+   "section": "about",
+   "text": "Ellen is a German linguist who teaches every level from A1 to C1, one student at a time."
+  },
+  {
+   "key": "about-4",
+   "section": "about",
+   "text": "She's also the founder of the"
+  },
+  {
+   "key": "about-5",
+   "section": "about",
+   "text": "German Mystery Club"
+  },
+  {
+   "key": "about-6",
+   "section": "about",
+   "text": ", where you learn German by solving cases."
+  },
+  {
+   "key": "about-7",
+   "section": "about",
+   "text": "🇩🇪 German"
+  },
+  {
+   "key": "about-8",
+   "section": "about",
+   "text": "🇬🇧 English"
+  },
+  {
+   "key": "about-9",
+   "section": "about",
+   "text": "🇫🇷 French"
+  },
+  {
+   "key": "about-10",
+   "section": "about",
+   "text": "Some Russian"
+  },
+  {
+   "key": "about-11",
+   "section": "about",
+   "text": "Some Norwegian"
+  },
+  {
+   "key": "final-1",
+   "section": "final",
+   "text": "Your German is better than you think."
+  },
+  {
+   "key": "final-2",
+   "section": "final",
+   "text": "Let's prove it. Your first lesson is all it takes to feel the difference."
+  },
+  {
+   "key": "final-3",
+   "section": "final",
+   "text": "Book your first lesson"
+  },
+  {
+   "key": "footer-1",
+   "section": "footer",
+   "text": "© 2026 German with Ellen ·"
+  },
+  {
+   "key": "footer-2",
+   "section": "footer",
+   "text": "Terms, privacy and contact"
+  },
+  {
+   "key": "footer-3",
+   "section": "footer",
+   "text": "Already a student?"
+  },
+  {
+   "key": "footer-4",
+   "section": "footer",
+   "text": "Sign in to your app →"
+  },
+  {
+   "key": "page-title",
+   "section": "page",
+   "text": "German with Ellen · Private German lessons"
+  },
+  {
+   "key": "page-description",
+   "section": "page",
+   "text": "Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. Start with an intro class, save with 10 classes, or solve cases in the German Mystery Club."
+  }
+ ]
+}
