@@ -4,13 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>German with Ellen · Private German lessons</title>
-<meta name="description" content="Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. €18 a lesson, or €15 each when you book 10." />
+<meta name="description" content="Private 1-on-1 German lessons online with Ellen, A1 to C1. Every student gets their own app with their lessons, materials and progress. Start with an intro class, save with 10 classes, or solve cases in the German Mystery Club." />
 <meta name="theme-color" content="#F4A261" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Special+Elite&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
 <style>
 :root{
   --apricot:#F4A261;--apricot-deep:#E8913E;--apricot-soft:#FFF0E0;--cream:#FFF8F0;--ink:#2D2D2D;
@@ -124,8 +124,8 @@ h2{font-size:clamp(38px,5vw,60px)}
 .step p{color:rgba(45,45,45,.68);font-size:17px}
 
 /* Prices */
-.prices{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:860px;margin:60px auto 0}
-.price{position:relative;text-align:left;padding:40px}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:60px auto 0}
+.price{position:relative;text-align:left;padding:36px 32px;display:flex;flex-direction:column}
 .price.best{background:var(--ink);color:#fff;border-color:transparent}
 .price .tag{position:absolute;top:-14px;right:28px;background:var(--apricot);color:var(--ink);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;box-shadow:0 3px 0 var(--apricot-deep)}
 .price h3{font-size:26px}
@@ -137,7 +137,7 @@ h2{font-size:clamp(38px,5vw,60px)}
 .price li{display:flex;gap:12px;align-items:center;font-size:16px}
 .price li svg{flex:none;color:var(--forest)}
 .price.best li svg{color:var(--apricot)}
-.price .btn{width:100%}
+.price .btn{width:100%;margin-top:auto}
 
 /* About */
 .about{background:#fff}
@@ -157,6 +157,57 @@ h2{font-size:clamp(38px,5vw,60px)}
 footer{padding:40px 0;font-size:14px;color:rgba(45,45,45,.55)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 footer a{font-weight:600;color:var(--ink)}
+
+/* German Mystery Club: its own look, a detective's desk at night */
+.gmc{--manila:#E8D5A8;--manila-deep:#C9AE72;--noir:#1F2A2E;--noir-deep:#141C1F;--red:#B3261E;--tape:#F5D90A;background:var(--noir-deep);color:var(--manila);overflow-x:clip;overflow-y:visible;padding:0 0 170px;z-index:2}
+.gmc h2{color:#fff;font-size:clamp(42px,6.4vw,82px)}
+.type{font-family:"Special Elite","Courier New",monospace;letter-spacing:.06em;text-transform:uppercase}
+.tape{position:absolute;left:-6%;width:112%;z-index:5;background:var(--tape);color:#1a1a1a;overflow:hidden;box-shadow:0 14px 30px -10px rgba(0,0,0,.6);pointer-events:none}
+.tape::before,.tape::after{content:"";display:block;height:9px;background:repeating-linear-gradient(-45deg,#1a1a1a 0 14px,transparent 14px 28px)}
+.tape div{display:flex;width:max-content;animation:tape 40s linear infinite}
+.tape span{font-weight:700;font-size:22px;letter-spacing:.16em;padding:7px 0 5px;white-space:nowrap}
+.tape.a{top:-34px;transform:rotate(-1.6deg)}
+.tape.b{bottom:46px;transform:rotate(2deg)}
+.tape.c{bottom:46px;transform:rotate(-2.4deg)}
+.tape.c div{animation-direction:reverse}
+.desk{position:relative;height:clamp(420px,44vw,680px);overflow:hidden}
+.desk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;animation:desk 26s ease-in-out infinite alternate}
+.desk::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--noir-deep) 2%,rgba(20,28,31,.25) 45%,rgba(20,28,31,.1));animation:lamp 7s infinite}
+.gmc-intro{position:relative;z-index:2;margin-top:-70px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.gmc-intro p.big{font-size:20px;color:rgba(232,213,168,.86);max-width:560px;margin-top:20px}
+.gmc .eyebrow{color:var(--tape);font-size:16px}
+.harriet{position:relative;justify-self:center;width:min(300px,74vw)}
+.harriet img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:8px solid var(--manila);box-shadow:0 0 0 5px var(--red),0 30px 60px -20px #000}
+.harriet figcaption{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);background:var(--manila);color:var(--noir);padding:8px 14px 5px;font-size:14px;white-space:nowrap;box-shadow:0 8px 18px -8px #000}
+.board{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:96px}
+.board svg.string{position:absolute;left:0;top:-30px;width:100%;height:90px;overflow:visible;z-index:3;pointer-events:none}
+.board .string path{fill:none;stroke:var(--red);stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2s .3s var(--soft)}
+.board.in .string path{stroke-dashoffset:0}
+.board.reveal{transform:none}
+.file{position:relative;background:linear-gradient(180deg,#F1E2BC,var(--manila));color:var(--noir);border-radius:6px 18px 18px 18px;padding:46px 26px 28px;box-shadow:0 26px 40px -24px #000;transition:transform .4s var(--spring)}
+.file:nth-of-type(1){transform:rotate(-2deg)}.file:nth-of-type(2){transform:rotate(1.2deg)}.file:nth-of-type(3){transform:rotate(-.8deg)}
+.file:hover{transform:rotate(0) translateY(-6px)}
+.file::before{content:"";position:absolute;top:12px;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f07a72,var(--red) 60%,#6e140f);box-shadow:0 3px 4px rgba(0,0,0,.4);z-index:4}
+.file .type{font-size:14px;color:var(--red)}
+.file h3{font-size:27px;margin:8px 0 10px}
+.file p{font-size:17px;color:rgba(31,42,46,.82)}
+.free{position:relative;margin-top:84px;background:#F8EFDA;color:var(--noir);border-radius:8px 28px 28px 28px;padding:44px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;box-shadow:0 34px 60px -30px #000}
+.free h3{font-size:clamp(30px,4vw,46px)}
+.free p{font-size:19px;color:rgba(31,42,46,.8);margin:14px 0 26px;max-width:560px}
+.stamp{font-size:clamp(24px,3vw,34px);line-height:1.15;text-align:center;color:var(--red);border:6px double var(--red);border-radius:10px;padding:20px 24px 14px;transform:rotate(-9deg)}
+.free.reveal .stamp{opacity:0}
+.free.in .stamp{animation:stamp .55s .5s cubic-bezier(.3,1.4,.5,1) both}
+.price.club{background:#1F2A2E;color:#E8D5A8;border-color:transparent}
+.price.club li svg{color:#F5D90A}
+.price.club .tag{background:#F5D90A;box-shadow:0 3px 0 #C9AE72}
+.btn-tape{background:#F5D90A;color:#1a1a1a;box-shadow:0 4px 0 #b8a100}
+.btn-tape:active{transform:translateY(3px);box-shadow:0 1px 0 #b8a100}
+@keyframes tape{to{transform:translateX(-50%)}}
+@keyframes desk{from{transform:scale(1.02)}to{transform:scale(1.1) translateX(-1.5%)}}
+@keyframes lamp{0%,91%,94%,97%,100%{opacity:1}92.5%,95.5%{opacity:.72}}
+@keyframes stamp{0%{opacity:0;transform:rotate(-20deg) scale(2.6)}70%{opacity:1;transform:rotate(-7deg) scale(.94)}100%{opacity:1;transform:rotate(-9deg) scale(1)}}
+@media (max-width:960px){.gmc-intro{grid-template-columns:1fr}.board{grid-template-columns:1fr;gap:34px}.board svg.string{display:none}.free{grid-template-columns:1fr;padding:32px 26px}.stamp{justify-self:center}}
+@media (max-width:640px){.desk{height:380px}.desk img{object-position:66% 50%}.tape span{font-size:17px}.gmc-intro{margin-top:-40px}}
 
 /* Motion */
 @keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(24px,-28px) scale(1.07)}}
@@ -204,6 +255,7 @@ footer a{font-weight:600;color:var(--ink)}
     <a class="brand" href="#top"><img class="logo" src="ellen.jpg" alt="" width="144" height="144" /><span>German with Ellen</span></a>
     <div class="navlinks">
       <a class="l" href="#app">The app</a>
+      <a class="l" href="#mystery-club">Mystery Club</a>
       <a class="l" href="#prices">Prices</a>
       <a class="l" href="#about">About Ellen</a>
       <a class="btn btn-pop book" href="#">Book a lesson</a>
@@ -314,36 +366,80 @@ footer a{font-weight:600;color:var(--ink)}
   </div>
 </section>
 
-<section class="pad" id="prices" style="padding-top:20px">
+<section class="gmc" id="mystery-club">
+  <div class="tape a" aria-hidden="true"><div><span class="type">Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; </span><span class="type">Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; </span></div></div>
+  <div class="desk"><img src="img/club/desk.jpg" alt="A detective and a German shepherd at a desk with a case file that says Learning German, Case by Case" /></div>
+  <div class="wrap">
+    <div class="gmc-intro">
+      <div class="reveal">
+        <p class="eyebrow type">Founded by Ellen</p>
+        <h2 style="margin-top:16px">German Mystery Club</h2>
+        <p class="big">Ellen is also the founder of the German Mystery Club, where you learn German by solving cases. Read the clues, work out what happened, and practise your German while you're busy catching someone.</p>
+      </div>
+      <figure class="harriet reveal"><picture><source srcset="img/club/harriet-still.jpg" media="(prefers-reduced-motion: reduce)" /><img src="img/club/harriet.webp" alt="Harriet the German shepherd" loading="lazy" width="512" height="512" /></picture><figcaption class="type">Harriet, on the case</figcaption></figure>
+    </div>
+    <div class="board reveal">
+      <svg class="string" viewBox="0 0 1100 90" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M178 52 Q365 80 550 52 Q735 80 922 52"/></svg>
+      <div class="file"><p class="type">Exhibit A</p><h3>Read the clues</h3><p>Every case is written in German. Open the file and find out what happened.</p></div>
+      <div class="file"><p class="type">Exhibit B</p><h3>Question everything</h3><p>Stuck? Ask Harriet, or swap theories with other members in the forum.</p></div>
+      <div class="file"><p class="type">Exhibit C</p><h3>Close the case</h3><p>Send in your answers, collect your points and climb the leaderboard.</p></div>
+    </div>
+    <div class="free reveal">
+      <div>
+        <h3>Book a private class, solve a case for free.</h3>
+        <p>Everyone who books a private class with Ellen gets one German Mystery Club case, on the house.</p>
+        <a class="btn btn-tape book" href="#">Book a class, get your case <span class="arrow">→</span></a>
+      </div>
+      <div class="stamp type" aria-hidden="true">Free<br>case</div>
+    </div>
+  </div>
+  <div class="tape b" aria-hidden="true"><div><span class="type">Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; </span><span class="type">Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; </span></div></div>
+  <div class="tape c" aria-hidden="true"><div><span class="type">Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; </span><span class="type">Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; Betreten verboten &nbsp;✕&nbsp; Do not cross &nbsp;✕&nbsp; </span></div></div>
+</section>
+
+<section class="pad" id="prices">
   <div class="wrap">
     <div class="center reveal">
       <p class="eyebrow">Prices</p>
-      <h2 style="margin-top:16px">Simple prices. App included.</h2>
-      <p class="sub">No subscription. Pay per lesson, or save with a pack of 10.</p>
+      <h2 style="margin-top:16px">Three ways to start.</h2>
+      <p class="sub" style="text-wrap:balance">Meet Ellen in an intro class, save with 10 classes, or learn by solving cases.</p>
     </div>
     <div class="prices">
       <div class="card price reveal">
-        <h3>Single lesson</h3>
-        <div class="amount"><b>€18</b><span>/ lesson</span></div>
-        <p class="note">Try it out, or book as you go.</p>
+        <h3>Intro class</h3>
+        <div class="amount"><b>€18</b></div>
+        <p class="note">Your first private class with Ellen.</p>
         <ul>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>1-on-1 with Ellen, online</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Every level, A1 to C1</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Your own student app</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>One Mystery Club case, free</li>
         </ul>
-        <a class="btn btn-forest book" href="#">Book a lesson</a>
+        <a class="btn btn-forest book" href="#">Book an intro class</a>
       </div>
       <div class="card price best reveal" style="transition-delay:.08s">
         <span class="tag">Save €30</span>
-        <h3>10 lessons</h3>
-        <div class="amount"><b>€15</b><span>/ lesson</span></div>
-        <p class="note">€150 for 10 lessons.</p>
+        <h3>10 classes</h3>
+        <div class="amount"><b>€15</b><span>/ class</span></div>
+        <p class="note">€150 for 10 private classes.</p>
         <ul>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>1-on-1 with Ellen, online</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Every level, A1 to C1</li>
           <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Your own student app</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>One Mystery Club case, free</li>
         </ul>
-        <a class="btn btn-pop book" href="#">Book 10 lessons</a>
+        <a class="btn btn-pop book" href="#">Book 10 classes</a>
+      </div>
+      <div class="card price club reveal" style="transition-delay:.16s">
+        <h3>German Mystery Club</h3>
+        <div class="amount"><b>€10</b><span>/ month</span></div>
+        <p class="note">Or €100 for a whole year.</p>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Mystery cases in German</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Harriet to help when you're stuck</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Forum, chat and leaderboard</li>
+        </ul>
+        <a class="btn btn-tape" id="club-join" href="#">Join the Club</a>
       </div>
     </div>
   </div>
@@ -356,6 +452,7 @@ footer a{font-weight:600;color:var(--ink)}
       <p class="eyebrow">Your teacher</p>
       <h2 style="margin-top:16px">Hi, this is Ellen.</h2>
       <p>Ellen is a German linguist who teaches every level from A1 to C1, one student at a time.</p>
+      <p>She's also the founder of the <a href="#mystery-club" style="font-weight:700;color:var(--forest);text-decoration:underline;text-underline-offset:3px">German Mystery Club</a>, where you learn German by solving cases.</p>
       <div class="langs"><span>🇩🇪 German</span><span>🇬🇧 English</span><span>🇫🇷 French</span><span>Some Russian</span><span>Some Norwegian</span></div>
     </div>
   </div>
@@ -381,6 +478,7 @@ footer a{font-weight:600;color:var(--ink)}
 // One place to change how people book.
 const BOOK = 'mailto:elisabeth.ellen178@gmail.com?subject=' + encodeURIComponent('German lessons')
 document.querySelectorAll('a.book').forEach(a => a.href = BOOK)
+document.getElementById('club-join').href = BOOK.split('?')[0] + '?subject=' + encodeURIComponent('German Mystery Club')
 
 const nav = document.getElementById('nav')
 addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 10), { passive: true })
