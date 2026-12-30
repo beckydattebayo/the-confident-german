@@ -164,7 +164,8 @@ export default {
     const look = (wanted ?? mine).design ?? {}, nonce = crypto.randomUUID()
     if (preview) { out.headers.set('Cache-Control', 'no-store'); out.headers.set('X-Robots-Tag', 'noindex') }
     const csp = out.headers.get('Content-Security-Policy')
-    if (csp) out.headers.set('Content-Security-Policy', csp.replace("style-src 'self'", `style-src 'self' 'nonce-${nonce}'`).replace("img-src 'self'", `img-src 'self' ${env.SUPABASE_URL || SUPABASE}`))
+    if (csp) out.headers.set('Content-Security-Policy', csp.replace("style-src 'self'", `style-src 'self' 'nonce-${nonce}'`).replace("script-src 'self'", `script-src 'self' 'nonce-${nonce}'`).replace("img-src 'self'", `img-src 'self' ${env.SUPABASE_URL || SUPABASE}`))
+    const js = legal ? '' : String(look.js ?? '').replace(/<(?=\/script|!--)/gi, '<\\') // never ends the tag early
     const css = (preview ? '.preview-note{position:fixed;z-index:999;left:50%;bottom:16px;transform:translateX(-50%);width:max-content;max-width:92vw;background:#1a1a1a;color:#fff;font:600 15px/1.4 system-ui,sans-serif;padding:12px 18px;border-radius:14px;text-align:center}\n' : '') + (legal ? (String(look.style ?? '').match(/:root\s*\{[^{}]*\}/g) ?? []).join('\n') : String(look.style ?? '')).replace(/</g, '') // the terms page takes only her colours and fonts
     const about = own && { 'page-title': `${own.title} · German with Ellen`, 'page-description': own.description || own.title, 'share-title': own.title, 'share-description': own.description || own.title }
     const w = (k) => about?.[k] ?? (Object.hasOwn(mine.words, k) ? mine.words[k] : undefined)
@@ -179,6 +180,7 @@ export default {
         if (css) el.append(`<style nonce="${nonce}">${css}</style>`, { html: true })
       } })
       .on('body', { element(el) {
+        if (js) el.append(`<script nonce="${nonce}">(() => {\n${js}\n})()</script>`, { html: true })
         if (preview) el.append(`<div class="preview-note">${wanted ? 'Preview. Only you see this until you approve it in the app.' : 'This preview is no longer there. This is the page as it is now.'}</div>`, { html: true })
       } })
       .on('img, source[srcset], link[rel="preload"]', { element(el) {
